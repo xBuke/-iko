@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Tamna baza — burgundy prema tamnozelenom */
+  --color-surface: #1a1208;
+  --color-surface-elevated: #241910;
+  --color-surface-deep: #120d07;
+
+  /* Zlatno-krem tipografija */
+  --color-gold: #e8d5b5;
+  --color-gold-muted: #c4a574;
+  --color-cream: #f5ebe0;
+
+  /* Akcenti (scroll / hover) */
+  --color-accent-wine: #4a1f24;
+  --color-accent-olive: #1f2e22;
+
+  --nav-transparent: rgba(26, 18, 8, 0);
+  --nav-solid: rgba(26, 18, 8, 0.92);
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-surface font-body text-cream antialiased;
+  }
+}
